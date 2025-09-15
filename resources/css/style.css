@@ -1,0 +1,179 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #333;
+}
+
+.active{
+    border-bottom: 1px solid #333;
+}
+
+.nav{
+    padding: 1rem;
+    line-height: 1.5;
+    width: 100vw;
+}
+
+.nav h1{
+    font-weight: 400;
+    font-size: 150%;
+    margin-bottom: 1.3rem;
+}
+
+.nav .nav-two ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+ } 
+
+.nav .nav-two ul li{
+    position: relative;
+}
+
+.nav .nav-two ul li small{
+    position: absolute;
+    top: -5px;
+    left: 40px;
+}
+
+.nav .nav-two ul li .chatcount{
+     top: -5px;
+     left: 30px;
+}
+
+.nav .nav-two ul li .notificationCount{
+     top: -5px;
+     left: 70px;
+}
+
+.sectioner{
+    background-color: #4e4e4e;
+    height: 100vh;
+    width: 100vw;
+    z-index: -1;
+}
+
+.create-post{
+    background-color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+.create-post button {
+    padding: 10px 30px;
+    background: #6e6e6e;
+    border: none;
+}
+
+.mypost{
+     background-color: #fff;
+    color: rgb(104, 103, 103);
+    height: 95vh;
+     width: 100vw;
+     padding: 1rem;
+     line-height: 1.6;
+     margin-top: 5px;
+     margin-bottom: 5px;
+}
+
+.mypost p{
+    font-weight: 700;
+}
+
+.mypost .back-image{
+    width: 100%;
+    height: 75%;
+}
+
+
+.mypost .back-image{
+    background-color: #4e4e4e;
+}
+
+
+.mypost .back-image img{
+     width: 100%;
+     height: 100%;
+     object-fit:contain;
+} 
+
+
+
+.mypost .small{
+    text-align: center;
+    font-weight: 500;
+    font-size: large;
+}
+
+.mypost .likeandcomt{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-around;
+    
+}
+
+.mypost .likeandcomt button {
+    margin: 10px;
+    padding: 10px 30px;
+}
+
+
+.comment{
+    z-index: 1;
+    background-color: white;
+    position: fixed;
+    width: 100vw;
+    height: 700px;
+    padding: 1rem;
+    color: #000;
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+  }
+
+.comment .innercomment{
+    width: 100%;
+    height: 80%;
+    border: 1px solid black;
+    overflow: scroll;
+}  
+
+.comment .backcom{
+    margin-bottom: 5px;
+    padding: 10px 30px;
+    border: none;
+    background: #4e4e4e;
+}
+
+.comment .addComment{
+     padding: 10px 30px;
+     border: none;
+     background: #4e4e4e;
+     margin-top: 5px;
+     border-radius: 10px;
+}
+
+.comment .sendComment{
+    margin-left: 3px;
+    padding: 10px 30px;
+    border: none;
+    background: #4e4e4e;
+}
+
+.oldercomment{
+    border-bottom: 1px solid black;
+    width: 100%;
+    padding: 10px 30px;
+    overflow: scroll;
+}
+
+
+
+
+
